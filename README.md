@@ -13,10 +13,6 @@ development skills.
 - Automatic name capitalization
 - Email normalization
 - Customer profile display
-- Interactive service selection menu
-- Seven available creative services
-- service selection validation
-- Personalized service confirmation
 
 ## Technologies Used
 - Python
