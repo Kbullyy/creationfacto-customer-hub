@@ -13,6 +13,10 @@ development skills.
 - Automatic name capitalization
 - Email normalization
 - Customer profile display
+- Interactive service selection menu
+- Seven available creative services
+- service selection validation
+- Personalized service confirmation
 
 ## Technologies Used
 - Python
@@ -22,7 +26,7 @@ development skills.
 
 ## Development Progress
 - [x] CF-001: Customer Registration
-- [ ] CF-002: Service Selection
+- [x] CF-002: Service Selection
 - [ ] CF-003: Order Price Calculator
 - [ ] CF-004: Order Status System
 - [ ] CF-005: Discount Calculator
